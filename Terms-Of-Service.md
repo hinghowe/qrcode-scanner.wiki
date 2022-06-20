@@ -12,7 +12,7 @@ When you post comments or use certain features of this website, you may be requi
 
 # Privacy
 
-You understand and agree that the data you provide to us during the registration process and certain information about you obtained from your use of this website may be collected, used and disclosed in accordance with the terms of our privacy policy. We encourage you to review our privacy policy at : https://hingho.s3.us-west-2.amazonaws.com/qrcode-reader-privacy
+You understand and agree that the data you provide to us during the registration process and certain information about you obtained from your use of this website may be collected, used and disclosed in accordance with the terms of our privacy policy. We encourage you to review our privacy policy at : https://github.com/hinghowe/qrcode-scanner/wiki/Privacy-Policy
 
 # Website content
 
