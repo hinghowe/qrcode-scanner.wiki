@@ -1,18 +1,22 @@
-Privacy Policy
+# Privacy Policy
+
 Your privacy is important to Our App Service. Our Privacy Policy describes how we collect, use, disclose, transfer, and store your information when you use our applications downloaded from App Store and other third-party app stores. 
 By installing and using the apps, you agree to this privacy policy and give an explicit and informed consent to the processing. If you do not agree, please do not install and use the apps. We hope our policy is straightforward and easy-to-understand. Please take a minute to review the details of our privacy practices below.
 
-WHAT INFORMATION WE COLLECT
+# WHAT INFORMATION WE COLLECT
+
 We do not collect any personal identity information from you when you download our IOS applications. To be specific, we do not require the consumers to get registered before downloading the application, nor do we keep track of the consumers' visits of our application, we even don't have a Server to store such information.
 
-PERSONAL INFORMATION
+# PERSONAL INFORMATION
+
 We made apps with your privacy in mind, so we do not collect personal identity information about you. In other words, we do not collect information such as your name, address, phone number, email address.
 
 About your location, we need get your location to automatically show weather data at your location. In the request send to the server, it has only longitude/latitude values. None of your personal identity information attached in the request. This mean, the server only knows longitude/latitude values, doesn't know those values belong to who.
 
 In situations, we guarantee that your personal identity information will only be used for contacting you and improving our services. We will never use such information (e.g., your name and email address) for any other purposes, such as to further market our products, or to disclose your personal information to a third party for commercial gains.
 
-NON-PERSONAL INFORMATION
+# NON-PERSONAL INFORMATION
+
 Non-personal information is data in a form that does not permit direct association with any specific individual, such as your Apple ID, CPN model, memory size, your phone IMEI number, phone model, rom, phone operator, location, install, uninstall, frequency of use, etc.
 
 We may collect and use non-personal information in some circumstances. To have a better understanding in user's behavior, solve problems in products and services, improve our products, services and advertising, we may collect non-personal information such as the data of install, frequency of use, country, equipment and channel. 
@@ -20,12 +24,14 @@ We may collect and use non-personal information in some circumstances. To have a
 If non-personal information is combined with personal information, we treat the combined information as personal information for the purposes of this Privacy Policy.
 
 
-SOURCES OF INFORMATION AND PURPOSES OF USE
+# SOURCES OF INFORMATION AND PURPOSES OF USE
+
 We collect information in order to provide you with better, higher-quality, and more personalized services. We also may obtain information about you (including personal information) from our business partners, such as vendors, and others.
 
 We also collect information you share with us from third-party social network providers, and technical and behavioral information about your use of the App. More information about the categories and sources of information is provided below.
 
-INFORMATION YOU CHOOSE TO PROVIDE
+# INFORMATION YOU CHOOSE TO PROVIDE
+
 For certain activities, such as when you register, upload content to the App, or contact us directly, you may provide some or all of the following information:
 - Registration information, such as age, username and password, language, and email or phone number
 - Profile information, such as name, social media account information, and profile image
@@ -37,7 +43,8 @@ For certain activities, such as when you register, upload content to the App, or
 - User-generated content, including comments, photographs, videos, and items that you choose to upload or broadcast on the App ("User Content")
 - Other User Information: When using certain Services, you may choose to input or provide access to certain information about yourself, such as photographs, physical and health related information, or other information to enhance your experience of the Services we provide.
 
-INFORMATION COLLECTED BY AUTOMATED MEANS ("AUTOMATED INFORMATION")
+# INFORMATION COLLECTED BY AUTOMATED MEANS ("AUTOMATED INFORMATION")
+
 We may collect Automated Information through the use of cookies, and other technologies. Automated Information includes information such as:
 - IP address
 - Operating system used (for example: IOS)
@@ -56,7 +63,8 @@ Third-Party Services. We may collect information about you from third-party serv
 Cookies, or such other technologies may include: "Pixel tags" which are tiny images that can be placed on a Web page or in our electronic communications to you in order to help us measure the effectiveness of our content by, for example, counting the number of individuals who visit us online or verifying whether you've opened one of our emails or seen one of our Web pages. "HTML5" may be used to store information on your computer or device about your website usage activities and to help determine how our Services are being used by our visitors, how the services can be improved and to customize our Services for our users.
 Other Sources. We may collect information about you from other publicly available sources.
 
-HOW WE USE YOUR INFORMATION 
+# HOW WE USE YOUR INFORMATION 
+
 This Information is generally used for the following purposes:
 - For the technical provision of our Services in order to be able to provide you with a functioning user-friendly experience
 - For tracking and responding to quality and safety matters
@@ -70,16 +78,19 @@ This Information is generally used for the following purposes:
 - Events and usage data are captured for our internal business analytics in order to understand how our users interact with our mobile applications and use our services. For example, we may capture when a user visits a screen, taps a button, permits notifications, upgrades, or otherwise interacts with the app
 - Monitoring and analyzing the effectiveness of our communications (including by identifying when emails sent to you have been received and read)
 
-HOW WE SHARE YOUR INFORMATION
+# HOW WE SHARE YOUR INFORMATION
+
 We are committed to maintaining your trust, and while we do not sell personal information to third parties, we want you to understand when and with whom we may share the information we collect for business purposes.
 Service Providers and Business Partners. We share the categories of personal information listed above with service providers and business partners to help us perform business operations and for business purposes, including research, payment processing and transaction fulfillment, database maintenance, administering contests and special offers, technology services, deliveries, email deployment, advertising, analytics, measurement, data storage and hosting, disaster recovery, search engine optimization, marketing, and data processing.
 For Legal Reasons. We may disclose your information to respond to subpoenas, court orders, legal process, law enforcement requests, legal claims, or government inquiries, and to protect and defend the rights, interests, safety, and security of our App Service, the platform, our affiliates, users, or the public. We may also share your information to enforce any terms applicable to the App, to exercise or defend any legal claims, and comply with any applicable law.
 With Your Consent. We may share information for other purposes pursuant to your consent or with your further direction. If you access third-party services, such as Facebook, or Twitter, to login to the App or to share information about your usage on the App with others, these third-party services may be able to collect information about you, including information about your activity on the App, and they may notify your connections on the third-party services about your use of the App, in accordance with their privacy policies. If you choose to engage in public activities on the App, you should be aware that any information you share may be read, collected, or used by other users. You should use caution in disclosing personal information while engaging. We are not responsible for the information you choose to submit.
 
-THIRD PARTY ACCOUNTS 
+# THIRD PARTY ACCOUNTS 
+
 Our App Service does not store any other third part service passwords. Your account information is not disclosed to this app and you are free to cancel any of your social networking website connections with this app at any time.
 
-YOUR RIGHTS 
+# YOUR RIGHTS 
+
 We hereby inform you that you have, as available and except as limited under applicable law, the following rights under the GDPR in relation to your personal data:
 
 - Right to access and rectification of personal data. You have the right to access and request that we rectify or amend incorrect or incomplete personal data about you that we have collected.
@@ -91,18 +102,22 @@ We hereby inform you that you have, as available and except as limited under app
 - Right to object to your personal data being processed for direct marketing purposes. If we send you electronic marketing messages based on your consent or as otherwise permitted by applicable law, you may, at any time, withdraw such consent or declare your objection. Any electronic marketing messages you receive from us will include an opt-out mechanism within the message itself, e.g., an 'unsubscribe' link in the email you receive from us.
 - Right to file a complaint. You can contact and have the right to lodge a complaint with your local Data Protection Authority.
 
-LEGAL BASIS FOR DATA PROCESSING 
+# LEGAL BASIS FOR DATA PROCESSING 
+
 We process Personal Data for the purposes set out in this Privacy Policy, as described above. Our legal basis to process personal data includes processing that is: necessary for the performance of the contract with you (for example, to provide you with the services you request and to identify and authenticate you so you may use the Sites); necessary to comply with legal requirements (for example, to comply with applicable accounting rules and to make mandatory disclosures to law enforcement); necessary for our legitimate interests (for example, to manage our relationship with you, to ensure the security of our services, to communicate with you about our products and services); and based on consent by our customers (for example, to place certain cookies and to share your information with third parties for advertising purposes).
 
 In some instances, you may be required to provide us with Personal Data for processing as described above, in order for us to be able to provide you all of our services, and for you to use all the features of our App.
 
-INTERNATIONAL TRANSFERS OF PERSONAL DATA
+# INTERNATIONAL TRANSFERS OF PERSONAL DATA
+
 Our business may require us to transfer your Personal Data to countries outside of the European Economic Area ("EEA"), including to countries such as the United States or Singapore.
 
-TRANSPARENCY AND CHOICE
+# TRANSPARENCY AND CHOICE
+
 You can also control which social websites you wish to share or upload.
 
-CHANGES
+# CHANGES
+
 Our Privacy Policy may change occasionally. We will not reduce your rights under this Privacy Policy without providing explicit, advance notice. We will post any privacy policy changes on this page and, in the event of significant changes, we will provide a more prominent notice (such as an email notification).
 
 If you have any questions regarding this Privacy Policy, please feel free to contact us through our developer account E-mail on App Store.
