@@ -1,5 +1,9 @@
 # Privacy Policy
 
+The Hingho Apps (hereinafter: ‘app’, ‘apps’ or ‘apps’)  is a app development and app publisher company. 
+
+We delivery Apps to almost all app stores all over the world. We create apps for  phones. By using the App, you are consenting to our processing of data as set forth in this Privacy Policy. Our terms for the use of Apps apply to your use of the Apps. 
+
 Your privacy is important to Our App Service. Our Privacy Policy describes how we collect, use, disclose, transfer, and store your information when you use our applications downloaded from App Store and other third-party app stores. 
 By installing and using the apps, you agree to this privacy policy and give an explicit and informed consent to the processing. If you do not agree, please do not install and use the apps. We hope our policy is straightforward and easy-to-understand. Please take a minute to review the details of our privacy practices below.
 
