@@ -15,6 +15,8 @@ About your location, we need get your location to automatically show weather dat
 
 In situations, we guarantee that your personal identity information will only be used for contacting you and improving our services. We will never use such information (e.g., your name and email address) for any other purposes, such as to further market our products, or to disclose your personal information to a third party for commercial gains.
 
+We do not store all personal information of users (for example, contact information), and we do not upload all personal information of users (for example, contact information) to our or other servers.
+
 # NON-PERSONAL INFORMATION
 
 Non-personal information is data in a form that does not permit direct association with any specific individual, such as your Apple ID, CPN model, memory size, your phone IMEI number, phone model, rom, phone operator, location, install, uninstall, frequency of use, etc.
